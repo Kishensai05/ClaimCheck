@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit your API key
+.env
+
+# Real policy PDFs, bills and generated indexes stay on your laptop only
+data/

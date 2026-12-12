@@ -1,0 +1,23 @@
+[project]
+name = "claimcheck"
+version = "0.1.0"
+description = "Check Indian health-insurance claims against the policy wording, with clause citations. Built day by day while learning LLMs, RAG and agents."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0",   # Google's official SDK for the Gemini API
+    "python-dotenv>=1.0",  # loads secrets from the .env file into environment variables
+]
+
+[dependency-groups]
+dev = ["pytest>=8.2", "ruff>=0.5"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""  # our package folder `claimcheck/` sits at the top level, not under src/
+
+[tool.ruff]
+line-length = 100
