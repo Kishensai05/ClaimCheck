@@ -13,7 +13,7 @@ from google.genai import types
 # os.environ. The key stays out of the code, so the code can be public on GitHub.
 load_dotenv()
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 
 def get_client() -> genai.Client:
